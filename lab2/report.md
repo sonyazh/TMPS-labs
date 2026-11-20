@@ -1,4 +1,4 @@
-# Library Management System — Lab 3
+# Library Management System — Lab 2
 
 ## Project goal
 
