@@ -70,7 +70,7 @@
         },
         {
             "type": "cppbuild",
-            "label": "C/C++: build Lab 3",
+            "label": "C/C++: build Lab 3 Smart Home",
             "command": "C:\\msys64\\ucrt64\\bin\\g++.exe",
             "args": [
                 "-std=c++17",
@@ -78,22 +78,20 @@
                 "-Wextra",
                 "-pedantic",
                 "-I",
-                "${workspaceFolder}\\lab 3\\include",
-                "${workspaceFolder}\\lab 3\\src\\Book.cpp",
-                "${workspaceFolder}\\lab 3\\src\\LegacyCsvCatalogue.cpp",
-                "${workspaceFolder}\\lab 3\\src\\CsvBookRepositoryAdapter.cpp",
-                "${workspaceFolder}\\lab 3\\src\\LoggingBookRepository.cpp",
-                "${workspaceFolder}\\lab 3\\src\\LoanPolicy.cpp",
-                "${workspaceFolder}\\lab 3\\src\\LibraryService.cpp",
-                "${workspaceFolder}\\lab 3\\src\\CatalogComponent.cpp",
-                "${workspaceFolder}\\lab 3\\src\\ConsoleActivityObserver.cpp",
-                "${workspaceFolder}\\lab 3\\src\\ConsoleUI.cpp",
-                "${workspaceFolder}\\lab 3\\src\\main.cpp",
+                "${workspaceFolder}\\lab3\\include",
+                "${workspaceFolder}\\lab3\\src\\Command.cpp",
+                "${workspaceFolder}\\lab3\\src\\ConsoleObserver.cpp",
+                "${workspaceFolder}\\lab3\\src\\HomeComponent.cpp",
+                "${workspaceFolder}\\lab3\\src\\HomeObserver.cpp",
+                "${workspaceFolder}\\lab3\\src\\HomeState.cpp",
+                "${workspaceFolder}\\lab3\\src\\SmartHome.cpp",
+                "${workspaceFolder}\\lab3\\src\\ConsoleUI.cpp",
+                "${workspaceFolder}\\lab3\\src\\main.cpp",
                 "-o",
-                "${workspaceFolder}\\lab 3\\lab3.exe"
+                "${workspaceFolder}\\lab3\\smart_home.exe"
             ],
             "options": {
-                "cwd": "${workspaceFolder}\\lab 3"
+                "cwd": "${workspaceFolder}\\lab3"
             },
             "problemMatcher": [
                 "$gcc"
@@ -102,12 +100,12 @@
         },
         {
             "type": "shell",
-            "label": "Run Lab 3",
-            "command": ".\\lab3.exe",
+            "label": "Run Lab 3 Smart Home",
+            "command": ".\\smart_home.exe",
             "options": {
-                "cwd": "${workspaceFolder}\\lab 3"
+                "cwd": "${workspaceFolder}\\lab3"
             },
-            "dependsOn": "C/C++: build Lab 3",
+            "dependsOn": "C/C++: build Lab 3 Smart Home",
             "dependsOrder": "sequence",
             "presentation": {
                 "reveal": "always",
