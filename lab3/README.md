@@ -13,6 +13,14 @@ g++ -std=c++17 -Wall -Wextra -pedantic -Iinclude src\Command.cpp src\ConsoleObse
 .\smart_home.exe
 ```
 
+if no success, do this:
+
+```powershell
+& "C:\msys64\ucrt64\bin\g++.exe" -std=c++17 -Wall -Wextra -pedantic -Iinclude src\Command.cpp src\ConsoleObserver.cpp src\HomeComponent.cpp src\HomeObserver.cpp src\HomeState.cpp src\SmartHome.cpp tests\test_main.cpp -o smart_home_tests.exe
+```
+
+then ```.smart_home.exe```.
+
 The app's menu can display the home tree, change modes, simulate motion,
 control a room or device, and undo or redo a device action. To see the patterns
 interact, switch to Away mode and simulate motion; the alarm and porch light

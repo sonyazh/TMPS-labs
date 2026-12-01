@@ -62,7 +62,7 @@ From this folder, compile all source files with a C++17 compiler:
 g++ -std=c++17 -Wall -Wextra -pedantic -Iinclude src\Book.cpp src\LegacyCsvCatalogue.cpp src\CsvBookRepositoryAdapter.cpp src\LoggingBookRepository.cpp src\LoanPolicy.cpp src\LibraryService.cpp src\CatalogComponent.cpp src\ConsoleActivityObserver.cpp src\ConsoleUI.cpp src\main.cpp -o lab3.exe
 ```
 
-Run `.\lab3.exe` from this folder on Windows (or `./lab3` on other platforms)
+Run `.\lab2.exe` from this folder on Windows (or `./lab2` on other platforms)
 so the program can find `catalogue.csv`. The CSV header is
 `id,title,status,access,shelf`; a status is `in` or `out`, and access is
 `loanable` or `reference`. Quoted titles may contain commas.
